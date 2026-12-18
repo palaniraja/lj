@@ -21,7 +21,7 @@ I've tested `lj` on macOS (Intel and Apple Silicon) and Debian (ARM64).
 
 ### Screenshot
 
-<p align="center"><img src="https://gist.github.com/user-attachments/assets/e3af6c7e-11a8-405c-b07e-aa6c01b70e14" alt="lj-screenshot"></p>
+![lj screenshot](assets/lj-screenshot.png)
 
 
 ## Features
