@@ -18,6 +18,11 @@ Every tool listed in the Jujutsu [community-built tools](https://www.jj-vcs.dev/
 
 I've tested `lj` on macOS (Intel and Apple Silicon) and Debian (ARM64).
 
+
+### Screenshot
+
+<img alt="lj-screenshot" src="https://gist.github.com/user-attachments/assets/e3af6c7e-11a8-405c-b07e-aa6c01b70e14" />
+
 ## Features
 
 ### Files
